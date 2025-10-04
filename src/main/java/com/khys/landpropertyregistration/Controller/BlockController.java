@@ -12,11 +12,13 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/properties")
-
+@CrossOrigin(origins = "http://localhost:5173")
 public class BlockController {
 
     @Autowired
     BlockService service;
+
+
 
     @PostMapping("/add")
     public Block addOrTransfer(@RequestBody Property property){
